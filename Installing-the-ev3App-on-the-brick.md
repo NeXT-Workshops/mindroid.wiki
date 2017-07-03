@@ -1,5 +1,8 @@
 If you have not imported the projects yet click [here](https://github.com/Echtzeitsysteme/mindroid#how-to-import-the-projects).
 
+## LeJOS
+[Download](https://sourceforge.net/projects/ev3.lejos.p/files/) and extract LeJOS in `zip` format on your computer. Export the location in which you installed the libraries as an environment variable `EV3_HOME`.
+
 ## Setup EV3 as Access Point
 Connect the EV3 brick to your computer.
 Select `PAN` in the EV3’s start menu, then select `Access Pt` -> `Address` -> `Advanced`.  
