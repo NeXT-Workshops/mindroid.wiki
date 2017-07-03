@@ -7,7 +7,7 @@ _See also: adb via Wifi._
 
 First, make sure that you completed the following tasks:  
 * Installing the _Robodancer_ app on the android phone  
-* Installing the _ev3App_ on the brick
+* [Installing the _ev3App_ on the brick](Installing-the-ev3App-on-the-brick)
 
 Open the _Robodancer_ app on the android phone. Turn the EV3 brick on. Connect the phone to the EV3 using a usb cable.
  
