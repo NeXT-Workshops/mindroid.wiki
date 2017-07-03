@@ -11,20 +11,19 @@ First, make sure that you completed the following tasks:
 
 Open the _Robodancer_ app on the android phone. Turn the EV3 brick on. Connect the phone to the EV3 using a usb cable.
  
-To establish a connection, _USB Tethering_ needs to be enabled on the phone. Either press _Activate Tethering_ in the _Robodancer_ app, or navigate to the phone's settings -> _More settings_ -> _Tethering and portable hotspot_ -> _enable USB Tethering_.  
+To establish a connection, `USB Tethering` needs to be enabled on the phone. Either press `Activate Tethering` in the _Robodancer_ app, or navigate to the phone's settings -> `More settings` -> `Tethering and portable hotspot` -> `enable USB Tethering`.  
 
 ## PAN USB settings
 
-Select _PAN_ in the EV3’s start menu, then select _USB Client_ -> _Address_ -> _Automatic_. Make sure that all other settings besides the address are set to _Automatic_ as well.  
-Navigate back to the start menu. The EV3 should restart its _PAN_ services and receive an ip address from the phone. When this process is successful, the ip address is displayed in the EV3’s start menu.  
+Select `PAN` in the EV3’s start menu, then select `USB Client` -> `Address` -> `Automatic`. Make sure that all other settings besides the address are set to `Automatic` as well.  
+Navigate back to the start menu. The EV3 should restart its `PAN` services and receive an ip address from the phone. When this process is successful, the ip address is displayed in the EV3’s start menu.  
 
 ## Choose default program
 _Skip to the next step if you chose the default program previously._  
-In the start menu, select _Programs_ -> _org.mindroid.ev3App.jar_.  
-Navigate to _Set as default_.  
-You can now start the _ev3App_ by selecting _Run Default_ in the EV3's start menu.
+In the start menu, select `Programs` -> `org.mindroid.ev3App.jar`.  
+Navigate to `Set as default`.  
+You can now start the _ev3App_ by selecting `Run Default` in the EV3's start menu.
 
 ## Finalize the connection
-Start the _ev3App_ on the brick. Please wait until the app displays _Waiting for connection_.  
-In the _Robodancer_ app on the phone, press _Connect to Robot_. Then press _Initialize Configuration_.
-
+Start the _ev3App_ on the brick. Please wait until the app displays "Waiting for connection".  
+In the _Robodancer_ app on the phone, press `Connect to Robot`. Then press `Initialize Configuration`.
