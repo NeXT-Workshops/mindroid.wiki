@@ -1,5 +1,13 @@
 Diese Seite ist eine Sammlung von Aufgaben, die noch nicht in Übungsblätter umgesetzt wurden.
 
+## Welche Fähigkeiten werden aktuell unterstützt?
+* EV3-Display
+* Fahren
+* Abstand messen (0/1, präzise)
+* Gyro(?)
+* Helligkeit messen (Mono/Stereo)
+* Nachrichtenversand
+
 ## Ping-Pong-Ball
 * **Anzahl Roboter**: 1
 * **Roboter-Fähigkeiten**: Fahren, Abstandssensor
