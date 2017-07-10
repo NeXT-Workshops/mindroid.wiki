@@ -1,4 +1,4 @@
-## Deutschsprachige Resourcen
+## Deutsch
 ### [Mindroid Hauptseite](DE-MindroidHauptseite)
 ### [Aufgabenübersicht](DE-Aufgabenübersicht)
-## Englischsprachige Resourcen
+## Englisch
