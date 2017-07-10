@@ -1,6 +1,6 @@
 ## Deutsch
 ### [Mindroid Hauptseite](DE-MindroidHauptseite)
-### [Aufgabenübersicht](DE-Aufgabenübersicht)
+### [Aufgabenübersicht](DE-Aufgaben/Übersicht)
 ## Englisch
 ### [Mindroid Homepage](Home)
 ### [EV3 setup](EN-Installing-the-ev3App-on-the-brick)
