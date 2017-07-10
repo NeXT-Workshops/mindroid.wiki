@@ -3,5 +3,5 @@
 ### [Aufgabenübersicht](DE-Aufgabenübersicht)
 ## Englisch
 ### [Mindroid Homepage](Home)
-### [EN Installing the ev3App on the brick](EV3 setup)
-### [EN-Connecting-the-phone-to-the-EV3-brick](EV3-smartphone)
+### [EV3 setup](EN Installing the ev3App on the brick)
+### [Connect EV3 and smartphone](EN-Connecting-the-phone-to-the-EV3-brick)
