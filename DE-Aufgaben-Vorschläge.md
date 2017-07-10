@@ -21,7 +21,7 @@ Diese Seite ist eine Sammlung von Aufgaben, die noch nicht in Übungsblätter um
 * **Herausforderung 1**: Schnell reagieren.
 * **Herausforderung 2**: Zwischenschritte einführen ("Augen halb zusammengekniffen").
 
-## Ping-Pong-Ball
+## Wand-Ping-Pong
 * **Anzahl Roboter**: 1
 * **Roboter-Fähigkeiten**: Fahren, Abstandssensor
 * **Zusammenfassung**: Der Roboter fährt ohne Zusammenstoß zwischen zwei Wänden hin und her.
@@ -35,6 +35,10 @@ Diese Seite ist eine Sammlung von Aufgaben, die noch nicht in Übungsblätter um
 * **Herausforderung 1**: Kein Unfall - Der Roboter darf mit keinem Gegenstand zusammenstoßen!
 * **Herausforderung 2**: Saubere Drehung - Wie lange schafft kann der Roboter auf einer Linie hin- und herfahren?
 * **Herausforderung 3**: Speed - Wie viele Runden (= Hin&Zurück) schafft der Roboter in 1 Minute?
+
+## Partner-Wand-Ping-Pong
+* *Variante von Wand-Ping-Pong, bei der sich die Roboter abwechseln**
+* **Herausforderung**: Die Roboter werden in zwei Gruppen entwickelt und müssen danach zusammenspielen.
 
 ## Insel und Klippe
 * **Anzahl Roboer**: 1
