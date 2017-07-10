@@ -1,4 +1,4 @@
-#Willkommen im Mindroid-Wiki!
+# Willkommen im Mindroid-Wiki!
 
 Dies ist die deutschsprachige Hauptseite.
 
