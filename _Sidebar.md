@@ -1,2 +1,2 @@
-[Mindroid Hauptseite](DE-MindroidHauptseite)
-[Aufgabenübersicht](DE-Aufgabenübersicht)
+### [Mindroid Hauptseite](DE-MindroidHauptseite)
+### [Aufgabenübersicht](DE-Aufgabenübersicht)
