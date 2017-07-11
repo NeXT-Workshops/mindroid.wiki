@@ -17,6 +17,7 @@ To establish a connection, `USB Tethering` needs to be enabled on the phone. Eit
 
 Select `PAN` in the EV3’s start menu, then select `USB Client` -> `Address` -> `Automatic`. Make sure that all other settings besides the address are set to `Automatic` as well.  
 Navigate back to the start menu. The EV3 should restart its `PAN` services and receive an ip address from the phone. When this process is successful, the ip address is displayed in the EV3’s start menu.  
+In the _Robodancer_ app on the smartphone, open the `Settings` and input the EV3's ip address.
 
 ## Choose default program
 _Skip to the next step if you chose the default program previously._  
