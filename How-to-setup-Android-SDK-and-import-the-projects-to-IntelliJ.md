@@ -15,7 +15,7 @@ _General hint: do this with a good internet-connection, as this can save you qui
    * Place the folder "tools" from the downloaded Android-SDK zip-package inside. 
 
 3. Navigate with command line to "\tools\bin" inside the just created folder 
-   * run    sdkmanager.bat "platform;android-25"
+   * run    sdkmanager "platform-tools"
 
 3. In the project-folder "androidApp" create the file "local.properties" 
    * Add the line "sdk.dir=C:/\Users/&#92;[username]/&#92;AppData/\Local/\Android/\Sdk"
